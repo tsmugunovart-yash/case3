@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+    text-align: center;
+}
+
+.slider {
+    width: 650px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border: 2px solid #333;
+}
+
+img {
+    width: 600px;
+    height: 350px;
+    object-fit: cover;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+#counter {
+    font-size: 18px;
+}
